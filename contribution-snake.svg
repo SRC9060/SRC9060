@@ -3,24 +3,297 @@
 .bg { fill: #0d1117; }
 .cell { rx: 2; ry: 2; width: 10px; height: 10px; }
 @keyframes move-seg-0 {
-  0.00% { transform: translate(564px, 46px); }
+  0.00% { transform: translate(354px, 46px); }
+  2.27% { transform: translate(354px, 46px); }
+  4.55% { transform: translate(340px, 46px); }
+  6.82% { transform: translate(326px, 46px); }
+  9.09% { transform: translate(312px, 46px); }
+  11.36% { transform: translate(298px, 46px); }
+  13.64% { transform: translate(284px, 46px); }
+  15.91% { transform: translate(270px, 46px); }
+  18.18% { transform: translate(256px, 46px); }
+  20.45% { transform: translate(242px, 46px); }
+  22.73% { transform: translate(228px, 46px); }
+  25.00% { transform: translate(214px, 46px); }
+  27.27% { transform: translate(200px, 46px); }
+  29.55% { transform: translate(186px, 46px); }
+  31.82% { transform: translate(172px, 46px); }
+  34.09% { transform: translate(158px, 46px); }
+  36.36% { transform: translate(144px, 46px); }
+  38.64% { transform: translate(130px, 46px); }
+  40.91% { transform: translate(116px, 46px); }
+  43.18% { transform: translate(102px, 46px); }
+  45.45% { transform: translate(102px, 60px); }
+  47.73% { transform: translate(102px, 74px); }
+  50.00% { transform: translate(102px, 88px); }
+  52.27% { transform: translate(102px, 74px); }
+  54.55% { transform: translate(102px, 60px); }
+  56.82% { transform: translate(116px, 60px); }
+  59.09% { transform: translate(130px, 60px); }
+  61.36% { transform: translate(144px, 60px); }
+  63.64% { transform: translate(158px, 60px); }
+  65.91% { transform: translate(172px, 60px); }
+  68.18% { transform: translate(186px, 60px); }
+  70.45% { transform: translate(200px, 60px); }
+  72.73% { transform: translate(214px, 60px); }
+  75.00% { transform: translate(228px, 60px); }
+  77.27% { transform: translate(242px, 60px); }
+  79.55% { transform: translate(256px, 60px); }
+  81.82% { transform: translate(270px, 60px); }
+  84.09% { transform: translate(284px, 60px); }
+  86.36% { transform: translate(298px, 60px); }
+  88.64% { transform: translate(312px, 60px); }
+  90.91% { transform: translate(326px, 60px); }
+  93.18% { transform: translate(340px, 60px); }
+  95.45% { transform: translate(354px, 60px); }
+  97.73% { transform: translate(368px, 60px); }
+  100.00% { transform: translate(354px, 60px); }
 }
 @keyframes move-seg-1 {
-  0.00% { transform: translate(564px, 46px); }
+  0.00% { transform: translate(354px, 46px); }
+  2.27% { transform: translate(354px, 46px); }
+  4.55% { transform: translate(354px, 46px); }
+  6.82% { transform: translate(340px, 46px); }
+  9.09% { transform: translate(326px, 46px); }
+  11.36% { transform: translate(312px, 46px); }
+  13.64% { transform: translate(298px, 46px); }
+  15.91% { transform: translate(284px, 46px); }
+  18.18% { transform: translate(270px, 46px); }
+  20.45% { transform: translate(256px, 46px); }
+  22.73% { transform: translate(242px, 46px); }
+  25.00% { transform: translate(228px, 46px); }
+  27.27% { transform: translate(214px, 46px); }
+  29.55% { transform: translate(200px, 46px); }
+  31.82% { transform: translate(186px, 46px); }
+  34.09% { transform: translate(172px, 46px); }
+  36.36% { transform: translate(158px, 46px); }
+  38.64% { transform: translate(144px, 46px); }
+  40.91% { transform: translate(130px, 46px); }
+  43.18% { transform: translate(116px, 46px); }
+  45.45% { transform: translate(102px, 46px); }
+  47.73% { transform: translate(102px, 60px); }
+  50.00% { transform: translate(102px, 74px); }
+  52.27% { transform: translate(102px, 88px); }
+  54.55% { transform: translate(102px, 74px); }
+  56.82% { transform: translate(102px, 60px); }
+  59.09% { transform: translate(116px, 60px); }
+  61.36% { transform: translate(130px, 60px); }
+  63.64% { transform: translate(144px, 60px); }
+  65.91% { transform: translate(158px, 60px); }
+  68.18% { transform: translate(172px, 60px); }
+  70.45% { transform: translate(186px, 60px); }
+  72.73% { transform: translate(200px, 60px); }
+  75.00% { transform: translate(214px, 60px); }
+  77.27% { transform: translate(228px, 60px); }
+  79.55% { transform: translate(242px, 60px); }
+  81.82% { transform: translate(256px, 60px); }
+  84.09% { transform: translate(270px, 60px); }
+  86.36% { transform: translate(284px, 60px); }
+  88.64% { transform: translate(298px, 60px); }
+  90.91% { transform: translate(312px, 60px); }
+  93.18% { transform: translate(326px, 60px); }
+  95.45% { transform: translate(340px, 60px); }
+  97.73% { transform: translate(354px, 60px); }
+  100.00% { transform: translate(368px, 60px); }
 }
 @keyframes move-seg-2 {
-  0.00% { transform: translate(564px, 46px); }
+  0.00% { transform: translate(354px, 46px); }
+  2.27% { transform: translate(354px, 46px); }
+  4.55% { transform: translate(354px, 46px); }
+  6.82% { transform: translate(354px, 46px); }
+  9.09% { transform: translate(340px, 46px); }
+  11.36% { transform: translate(326px, 46px); }
+  13.64% { transform: translate(312px, 46px); }
+  15.91% { transform: translate(298px, 46px); }
+  18.18% { transform: translate(284px, 46px); }
+  20.45% { transform: translate(270px, 46px); }
+  22.73% { transform: translate(256px, 46px); }
+  25.00% { transform: translate(242px, 46px); }
+  27.27% { transform: translate(228px, 46px); }
+  29.55% { transform: translate(214px, 46px); }
+  31.82% { transform: translate(200px, 46px); }
+  34.09% { transform: translate(186px, 46px); }
+  36.36% { transform: translate(172px, 46px); }
+  38.64% { transform: translate(158px, 46px); }
+  40.91% { transform: translate(144px, 46px); }
+  43.18% { transform: translate(130px, 46px); }
+  45.45% { transform: translate(116px, 46px); }
+  47.73% { transform: translate(102px, 46px); }
+  50.00% { transform: translate(102px, 60px); }
+  52.27% { transform: translate(102px, 74px); }
+  54.55% { transform: translate(102px, 88px); }
+  56.82% { transform: translate(102px, 74px); }
+  59.09% { transform: translate(102px, 60px); }
+  61.36% { transform: translate(116px, 60px); }
+  63.64% { transform: translate(130px, 60px); }
+  65.91% { transform: translate(144px, 60px); }
+  68.18% { transform: translate(158px, 60px); }
+  70.45% { transform: translate(172px, 60px); }
+  72.73% { transform: translate(186px, 60px); }
+  75.00% { transform: translate(200px, 60px); }
+  77.27% { transform: translate(214px, 60px); }
+  79.55% { transform: translate(228px, 60px); }
+  81.82% { transform: translate(242px, 60px); }
+  84.09% { transform: translate(256px, 60px); }
+  86.36% { transform: translate(270px, 60px); }
+  88.64% { transform: translate(284px, 60px); }
+  90.91% { transform: translate(298px, 60px); }
+  93.18% { transform: translate(312px, 60px); }
+  95.45% { transform: translate(326px, 60px); }
+  97.73% { transform: translate(340px, 60px); }
+  100.00% { transform: translate(354px, 60px); }
 }
 @keyframes move-seg-3 {
-  0.00% { transform: translate(564px, 46px); }
+  0.00% { transform: translate(354px, 46px); }
+  2.27% { transform: translate(354px, 46px); }
+  4.55% { transform: translate(354px, 46px); }
+  6.82% { transform: translate(354px, 46px); }
+  9.09% { transform: translate(354px, 46px); }
+  11.36% { transform: translate(340px, 46px); }
+  13.64% { transform: translate(326px, 46px); }
+  15.91% { transform: translate(312px, 46px); }
+  18.18% { transform: translate(298px, 46px); }
+  20.45% { transform: translate(284px, 46px); }
+  22.73% { transform: translate(270px, 46px); }
+  25.00% { transform: translate(256px, 46px); }
+  27.27% { transform: translate(242px, 46px); }
+  29.55% { transform: translate(228px, 46px); }
+  31.82% { transform: translate(214px, 46px); }
+  34.09% { transform: translate(200px, 46px); }
+  36.36% { transform: translate(186px, 46px); }
+  38.64% { transform: translate(172px, 46px); }
+  40.91% { transform: translate(158px, 46px); }
+  43.18% { transform: translate(144px, 46px); }
+  45.45% { transform: translate(130px, 46px); }
+  47.73% { transform: translate(116px, 46px); }
+  50.00% { transform: translate(102px, 46px); }
+  52.27% { transform: translate(102px, 60px); }
+  54.55% { transform: translate(102px, 74px); }
+  56.82% { transform: translate(102px, 88px); }
+  59.09% { transform: translate(102px, 74px); }
+  61.36% { transform: translate(102px, 60px); }
+  63.64% { transform: translate(116px, 60px); }
+  65.91% { transform: translate(130px, 60px); }
+  68.18% { transform: translate(144px, 60px); }
+  70.45% { transform: translate(158px, 60px); }
+  72.73% { transform: translate(172px, 60px); }
+  75.00% { transform: translate(186px, 60px); }
+  77.27% { transform: translate(200px, 60px); }
+  79.55% { transform: translate(214px, 60px); }
+  81.82% { transform: translate(228px, 60px); }
+  84.09% { transform: translate(242px, 60px); }
+  86.36% { transform: translate(256px, 60px); }
+  88.64% { transform: translate(270px, 60px); }
+  90.91% { transform: translate(284px, 60px); }
+  93.18% { transform: translate(298px, 60px); }
+  95.45% { transform: translate(312px, 60px); }
+  97.73% { transform: translate(326px, 60px); }
+  100.00% { transform: translate(340px, 60px); }
 }
 @keyframes move-seg-4 {
-  0.00% { transform: translate(564px, 46px); }
+  0.00% { transform: translate(354px, 46px); }
+  2.27% { transform: translate(354px, 46px); }
+  4.55% { transform: translate(354px, 46px); }
+  6.82% { transform: translate(354px, 46px); }
+  9.09% { transform: translate(354px, 46px); }
+  11.36% { transform: translate(354px, 46px); }
+  13.64% { transform: translate(340px, 46px); }
+  15.91% { transform: translate(326px, 46px); }
+  18.18% { transform: translate(312px, 46px); }
+  20.45% { transform: translate(298px, 46px); }
+  22.73% { transform: translate(284px, 46px); }
+  25.00% { transform: translate(270px, 46px); }
+  27.27% { transform: translate(256px, 46px); }
+  29.55% { transform: translate(242px, 46px); }
+  31.82% { transform: translate(228px, 46px); }
+  34.09% { transform: translate(214px, 46px); }
+  36.36% { transform: translate(200px, 46px); }
+  38.64% { transform: translate(186px, 46px); }
+  40.91% { transform: translate(172px, 46px); }
+  43.18% { transform: translate(158px, 46px); }
+  45.45% { transform: translate(144px, 46px); }
+  47.73% { transform: translate(130px, 46px); }
+  50.00% { transform: translate(116px, 46px); }
+  52.27% { transform: translate(102px, 46px); }
+  54.55% { transform: translate(102px, 60px); }
+  56.82% { transform: translate(102px, 74px); }
+  59.09% { transform: translate(102px, 88px); }
+  61.36% { transform: translate(102px, 74px); }
+  63.64% { transform: translate(102px, 60px); }
+  65.91% { transform: translate(116px, 60px); }
+  68.18% { transform: translate(130px, 60px); }
+  70.45% { transform: translate(144px, 60px); }
+  72.73% { transform: translate(158px, 60px); }
+  75.00% { transform: translate(172px, 60px); }
+  77.27% { transform: translate(186px, 60px); }
+  79.55% { transform: translate(200px, 60px); }
+  81.82% { transform: translate(214px, 60px); }
+  84.09% { transform: translate(228px, 60px); }
+  86.36% { transform: translate(242px, 60px); }
+  88.64% { transform: translate(256px, 60px); }
+  90.91% { transform: translate(270px, 60px); }
+  93.18% { transform: translate(284px, 60px); }
+  95.45% { transform: translate(298px, 60px); }
+  97.73% { transform: translate(312px, 60px); }
+  100.00% { transform: translate(326px, 60px); }
 }
 @keyframes move-seg-5 {
-  0.00% { transform: translate(564px, 46px); }
+  0.00% { transform: translate(354px, 46px); }
+  2.27% { transform: translate(354px, 46px); }
+  4.55% { transform: translate(354px, 46px); }
+  6.82% { transform: translate(354px, 46px); }
+  9.09% { transform: translate(354px, 46px); }
+  11.36% { transform: translate(354px, 46px); }
+  13.64% { transform: translate(354px, 46px); }
+  15.91% { transform: translate(340px, 46px); }
+  18.18% { transform: translate(326px, 46px); }
+  20.45% { transform: translate(312px, 46px); }
+  22.73% { transform: translate(298px, 46px); }
+  25.00% { transform: translate(284px, 46px); }
+  27.27% { transform: translate(270px, 46px); }
+  29.55% { transform: translate(256px, 46px); }
+  31.82% { transform: translate(242px, 46px); }
+  34.09% { transform: translate(228px, 46px); }
+  36.36% { transform: translate(214px, 46px); }
+  38.64% { transform: translate(200px, 46px); }
+  40.91% { transform: translate(186px, 46px); }
+  43.18% { transform: translate(172px, 46px); }
+  45.45% { transform: translate(158px, 46px); }
+  47.73% { transform: translate(144px, 46px); }
+  50.00% { transform: translate(130px, 46px); }
+  52.27% { transform: translate(116px, 46px); }
+  54.55% { transform: translate(102px, 46px); }
+  56.82% { transform: translate(102px, 60px); }
+  59.09% { transform: translate(102px, 74px); }
+  61.36% { transform: translate(102px, 88px); }
+  63.64% { transform: translate(102px, 74px); }
+  65.91% { transform: translate(102px, 60px); }
+  68.18% { transform: translate(116px, 60px); }
+  70.45% { transform: translate(130px, 60px); }
+  72.73% { transform: translate(144px, 60px); }
+  75.00% { transform: translate(158px, 60px); }
+  77.27% { transform: translate(172px, 60px); }
+  79.55% { transform: translate(186px, 60px); }
+  81.82% { transform: translate(200px, 60px); }
+  84.09% { transform: translate(214px, 60px); }
+  86.36% { transform: translate(228px, 60px); }
+  88.64% { transform: translate(242px, 60px); }
+  90.91% { transform: translate(256px, 60px); }
+  93.18% { transform: translate(270px, 60px); }
+  95.45% { transform: translate(284px, 60px); }
+  97.73% { transform: translate(298px, 60px); }
+  100.00% { transform: translate(312px, 60px); }
 }
 @keyframes move-food {
+  0.00% { transform: translate(102px, 88px); opacity: 1; }
+  47.72% { transform: translate(102px, 88px); opacity: 1; }
+  47.73% { opacity: 0; }
+  47.73% { transform: translate(368px, 60px); opacity: 1; }
+  95.44% { transform: translate(368px, 60px); opacity: 1; }
+  95.45% { opacity: 0; }
+  95.45% { transform: translate(354px, 46px); opacity: 1; }
+  99.99% { transform: translate(354px, 46px); opacity: 1; }
+  100.00% { opacity: 0; }
 }
 
 </style>
@@ -59,26 +332,26 @@
 <rect class="cell" x="424" y="4" fill="#161b22" />
 <rect class="cell" x="438" y="4" fill="#161b22" />
 <rect class="cell" x="452" y="4" fill="#161b22" />
-<rect class="cell" x="466" y="4" fill="#161b22" />
-<rect class="cell" x="480" y="4" fill="#0e4429" />
-<rect class="cell" x="494" y="4" fill="#161b22" />
-<rect class="cell" x="508" y="4" fill="#0e4429" />
-<rect class="cell" x="522" y="4" fill="#161b22" />
+<rect class="cell" x="466" y="4" fill="#0e4429" />
+<rect class="cell" x="480" y="4" fill="#161b22" />
+<rect class="cell" x="494" y="4" fill="#0e4429" />
+<rect class="cell" x="508" y="4" fill="#161b22" />
+<rect class="cell" x="522" y="4" fill="#0e4429" />
 <rect class="cell" x="536" y="4" fill="#0e4429" />
-<rect class="cell" x="550" y="4" fill="#0e4429" />
+<rect class="cell" x="550" y="4" fill="#161b22" />
 <rect class="cell" x="564" y="4" fill="#161b22" />
-<rect class="cell" x="578" y="4" fill="#161b22" />
-<rect class="cell" x="592" y="4" fill="#0e4429" />
-<rect class="cell" x="606" y="4" fill="#006d32" />
-<rect class="cell" x="620" y="4" fill="#0e4429" />
-<rect class="cell" x="634" y="4" fill="#161b22" />
-<rect class="cell" x="648" y="4" fill="#0e4429" />
+<rect class="cell" x="578" y="4" fill="#0e4429" />
+<rect class="cell" x="592" y="4" fill="#006d32" />
+<rect class="cell" x="606" y="4" fill="#0e4429" />
+<rect class="cell" x="620" y="4" fill="#161b22" />
+<rect class="cell" x="634" y="4" fill="#0e4429" />
+<rect class="cell" x="648" y="4" fill="#161b22" />
 <rect class="cell" x="662" y="4" fill="#161b22" />
 <rect class="cell" x="676" y="4" fill="#161b22" />
 <rect class="cell" x="690" y="4" fill="#161b22" />
 <rect class="cell" x="704" y="4" fill="#161b22" />
-<rect class="cell" x="718" y="4" fill="#161b22" />
-<rect class="cell" x="732" y="4" fill="#0e4429" />
+<rect class="cell" x="718" y="4" fill="#0e4429" />
+<rect class="cell" x="732" y="4" fill="#161b22" />
 <rect class="cell" x="4" y="18" fill="#161b22" />
 <rect class="cell" x="18" y="18" fill="#161b22" />
 <rect class="cell" x="32" y="18" fill="#161b22" />
@@ -113,25 +386,25 @@
 <rect class="cell" x="438" y="18" fill="#161b22" />
 <rect class="cell" x="452" y="18" fill="#161b22" />
 <rect class="cell" x="466" y="18" fill="#161b22" />
-<rect class="cell" x="480" y="18" fill="#161b22" />
+<rect class="cell" x="480" y="18" fill="#0e4429" />
 <rect class="cell" x="494" y="18" fill="#0e4429" />
-<rect class="cell" x="508" y="18" fill="#0e4429" />
-<rect class="cell" x="522" y="18" fill="#161b22" />
-<rect class="cell" x="536" y="18" fill="#006d32" />
-<rect class="cell" x="550" y="18" fill="#0e4429" />
-<rect class="cell" x="564" y="18" fill="#161b22" />
-<rect class="cell" x="578" y="18" fill="#0e4429" />
-<rect class="cell" x="592" y="18" fill="#161b22" />
-<rect class="cell" x="606" y="18" fill="#0e4429" />
+<rect class="cell" x="508" y="18" fill="#161b22" />
+<rect class="cell" x="522" y="18" fill="#006d32" />
+<rect class="cell" x="536" y="18" fill="#0e4429" />
+<rect class="cell" x="550" y="18" fill="#161b22" />
+<rect class="cell" x="564" y="18" fill="#0e4429" />
+<rect class="cell" x="578" y="18" fill="#161b22" />
+<rect class="cell" x="592" y="18" fill="#0e4429" />
+<rect class="cell" x="606" y="18" fill="#161b22" />
 <rect class="cell" x="620" y="18" fill="#161b22" />
 <rect class="cell" x="634" y="18" fill="#161b22" />
 <rect class="cell" x="648" y="18" fill="#161b22" />
-<rect class="cell" x="662" y="18" fill="#161b22" />
-<rect class="cell" x="676" y="18" fill="#0e4429" />
-<rect class="cell" x="690" y="18" fill="#161b22" />
-<rect class="cell" x="704" y="18" fill="#39d353" />
-<rect class="cell" x="718" y="18" fill="#161b22" />
-<rect class="cell" x="732" y="18" fill="#0e4429" />
+<rect class="cell" x="662" y="18" fill="#0e4429" />
+<rect class="cell" x="676" y="18" fill="#161b22" />
+<rect class="cell" x="690" y="18" fill="#39d353" />
+<rect class="cell" x="704" y="18" fill="#161b22" />
+<rect class="cell" x="718" y="18" fill="#0e4429" />
+<rect class="cell" x="732" y="18" fill="#161b22" />
 <rect class="cell" x="4" y="32" fill="#161b22" />
 <rect class="cell" x="18" y="32" fill="#161b22" />
 <rect class="cell" x="32" y="32" fill="#161b22" />
@@ -166,23 +439,23 @@
 <rect class="cell" x="438" y="32" fill="#161b22" />
 <rect class="cell" x="452" y="32" fill="#161b22" />
 <rect class="cell" x="466" y="32" fill="#161b22" />
-<rect class="cell" x="480" y="32" fill="#161b22" />
+<rect class="cell" x="480" y="32" fill="#0e4429" />
 <rect class="cell" x="494" y="32" fill="#0e4429" />
-<rect class="cell" x="508" y="32" fill="#0e4429" />
-<rect class="cell" x="522" y="32" fill="#161b22" />
-<rect class="cell" x="536" y="32" fill="#0e4429" />
+<rect class="cell" x="508" y="32" fill="#161b22" />
+<rect class="cell" x="522" y="32" fill="#0e4429" />
+<rect class="cell" x="536" y="32" fill="#161b22" />
 <rect class="cell" x="550" y="32" fill="#161b22" />
-<rect class="cell" x="564" y="32" fill="#161b22" />
-<rect class="cell" x="578" y="32" fill="#39d353" />
-<rect class="cell" x="592" y="32" fill="#161b22" />
-<rect class="cell" x="606" y="32" fill="#0e4429" />
-<rect class="cell" x="620" y="32" fill="#006d32" />
+<rect class="cell" x="564" y="32" fill="#39d353" />
+<rect class="cell" x="578" y="32" fill="#161b22" />
+<rect class="cell" x="592" y="32" fill="#0e4429" />
+<rect class="cell" x="606" y="32" fill="#006d32" />
+<rect class="cell" x="620" y="32" fill="#161b22" />
 <rect class="cell" x="634" y="32" fill="#161b22" />
-<rect class="cell" x="648" y="32" fill="#161b22" />
+<rect class="cell" x="648" y="32" fill="#006d32" />
 <rect class="cell" x="662" y="32" fill="#006d32" />
-<rect class="cell" x="676" y="32" fill="#006d32" />
-<rect class="cell" x="690" y="32" fill="#161b22" />
-<rect class="cell" x="704" y="32" fill="#0e4429" />
+<rect class="cell" x="676" y="32" fill="#161b22" />
+<rect class="cell" x="690" y="32" fill="#0e4429" />
+<rect class="cell" x="704" y="32" fill="#161b22" />
 <rect class="cell" x="718" y="32" fill="#161b22" />
 <rect class="cell" x="732" y="32" fill="#161b22" />
 <rect class="cell" x="4" y="46" fill="#161b22" />
@@ -222,17 +495,17 @@
 <rect class="cell" x="480" y="46" fill="#161b22" />
 <rect class="cell" x="494" y="46" fill="#161b22" />
 <rect class="cell" x="508" y="46" fill="#161b22" />
-<rect class="cell" x="522" y="46" fill="#161b22" />
-<rect class="cell" x="536" y="46" fill="#0e4429" />
+<rect class="cell" x="522" y="46" fill="#0e4429" />
+<rect class="cell" x="536" y="46" fill="#161b22" />
 <rect class="cell" x="550" y="46" fill="#161b22" />
 <rect class="cell" x="564" y="46" fill="#161b22" />
 <rect class="cell" x="578" y="46" fill="#161b22" />
-<rect class="cell" x="592" y="46" fill="#161b22" />
-<rect class="cell" x="606" y="46" fill="#0e4429" />
-<rect class="cell" x="620" y="46" fill="#26a641" />
+<rect class="cell" x="592" y="46" fill="#0e4429" />
+<rect class="cell" x="606" y="46" fill="#26a641" />
+<rect class="cell" x="620" y="46" fill="#161b22" />
 <rect class="cell" x="634" y="46" fill="#161b22" />
-<rect class="cell" x="648" y="46" fill="#161b22" />
-<rect class="cell" x="662" y="46" fill="#0e4429" />
+<rect class="cell" x="648" y="46" fill="#0e4429" />
+<rect class="cell" x="662" y="46" fill="#161b22" />
 <rect class="cell" x="676" y="46" fill="#161b22" />
 <rect class="cell" x="690" y="46" fill="#161b22" />
 <rect class="cell" x="704" y="46" fill="#161b22" />
@@ -274,13 +547,13 @@
 <rect class="cell" x="466" y="60" fill="#161b22" />
 <rect class="cell" x="480" y="60" fill="#161b22" />
 <rect class="cell" x="494" y="60" fill="#161b22" />
-<rect class="cell" x="508" y="60" fill="#161b22" />
+<rect class="cell" x="508" y="60" fill="#0e4429" />
 <rect class="cell" x="522" y="60" fill="#0e4429" />
 <rect class="cell" x="536" y="60" fill="#0e4429" />
-<rect class="cell" x="550" y="60" fill="#0e4429" />
-<rect class="cell" x="564" y="60" fill="#161b22" />
-<rect class="cell" x="578" y="60" fill="#0e4429" />
-<rect class="cell" x="592" y="60" fill="#006d32" />
+<rect class="cell" x="550" y="60" fill="#161b22" />
+<rect class="cell" x="564" y="60" fill="#0e4429" />
+<rect class="cell" x="578" y="60" fill="#006d32" />
+<rect class="cell" x="592" y="60" fill="#161b22" />
 <rect class="cell" x="606" y="60" fill="#161b22" />
 <rect class="cell" x="620" y="60" fill="#161b22" />
 <rect class="cell" x="634" y="60" fill="#161b22" />
@@ -323,16 +596,16 @@
 <rect class="cell" x="410" y="74" fill="#161b22" />
 <rect class="cell" x="424" y="74" fill="#161b22" />
 <rect class="cell" x="438" y="74" fill="#161b22" />
-<rect class="cell" x="452" y="74" fill="#161b22" />
-<rect class="cell" x="466" y="74" fill="#006d32" />
+<rect class="cell" x="452" y="74" fill="#006d32" />
+<rect class="cell" x="466" y="74" fill="#161b22" />
 <rect class="cell" x="480" y="74" fill="#161b22" />
 <rect class="cell" x="494" y="74" fill="#161b22" />
-<rect class="cell" x="508" y="74" fill="#161b22" />
-<rect class="cell" x="522" y="74" fill="#0e4429" />
-<rect class="cell" x="536" y="74" fill="#161b22" />
-<rect class="cell" x="550" y="74" fill="#006d32" />
+<rect class="cell" x="508" y="74" fill="#0e4429" />
+<rect class="cell" x="522" y="74" fill="#161b22" />
+<rect class="cell" x="536" y="74" fill="#006d32" />
+<rect class="cell" x="550" y="74" fill="#0e4429" />
 <rect class="cell" x="564" y="74" fill="#0e4429" />
-<rect class="cell" x="578" y="74" fill="#0e4429" />
+<rect class="cell" x="578" y="74" fill="#161b22" />
 <rect class="cell" x="592" y="74" fill="#161b22" />
 <rect class="cell" x="606" y="74" fill="#161b22" />
 <rect class="cell" x="620" y="74" fill="#161b22" />
@@ -376,26 +649,26 @@
 <rect class="cell" x="410" y="88" fill="#161b22" />
 <rect class="cell" x="424" y="88" fill="#161b22" />
 <rect class="cell" x="438" y="88" fill="#161b22" />
-<rect class="cell" x="452" y="88" fill="#161b22" />
-<rect class="cell" x="466" y="88" fill="#0e4429" />
+<rect class="cell" x="452" y="88" fill="#0e4429" />
+<rect class="cell" x="466" y="88" fill="#161b22" />
 <rect class="cell" x="480" y="88" fill="#161b22" />
 <rect class="cell" x="494" y="88" fill="#161b22" />
-<rect class="cell" x="508" y="88" fill="#161b22" />
+<rect class="cell" x="508" y="88" fill="#0e4429" />
 <rect class="cell" x="522" y="88" fill="#0e4429" />
 <rect class="cell" x="536" y="88" fill="#0e4429" />
 <rect class="cell" x="550" y="88" fill="#0e4429" />
 <rect class="cell" x="564" y="88" fill="#0e4429" />
-<rect class="cell" x="578" y="88" fill="#0e4429" />
+<rect class="cell" x="578" y="88" fill="#161b22" />
 <rect class="cell" x="592" y="88" fill="#161b22" />
-<rect class="cell" x="606" y="88" fill="#161b22" />
-<rect class="cell" x="620" y="88" fill="#006d32" />
+<rect class="cell" x="606" y="88" fill="#006d32" />
+<rect class="cell" x="620" y="88" fill="#161b22" />
 <rect class="cell" x="634" y="88" fill="#161b22" />
 <rect class="cell" x="648" y="88" fill="#161b22" />
 <rect class="cell" x="662" y="88" fill="#161b22" />
 <rect class="cell" x="676" y="88" fill="#161b22" />
 <rect class="cell" x="690" y="88" fill="#161b22" />
-<rect class="cell" x="704" y="88" fill="#161b22" />
-<rect class="cell" x="718" y="88" fill="#0e4429" />
+<rect class="cell" x="704" y="88" fill="#0e4429" />
+<rect class="cell" x="718" y="88" fill="#161b22" />
 <rect class="cell" x="732" y="88" fill="#161b22" />
 </g>
 <g id="snake">
