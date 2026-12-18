@@ -3,22 +3,22 @@
 .bg { fill: #0d1117; }
 .cell { rx: 2; ry: 2; width: 10px; height: 10px; }
 @keyframes move-seg-0 {
-  0.00% { transform: translate(508px, 74px); }
+  0.00% { transform: translate(732px, 60px); }
 }
 @keyframes move-seg-1 {
-  0.00% { transform: translate(508px, 74px); }
+  0.00% { transform: translate(732px, 60px); }
 }
 @keyframes move-seg-2 {
-  0.00% { transform: translate(508px, 74px); }
+  0.00% { transform: translate(732px, 60px); }
 }
 @keyframes move-seg-3 {
-  0.00% { transform: translate(508px, 74px); }
+  0.00% { transform: translate(732px, 60px); }
 }
 @keyframes move-seg-4 {
-  0.00% { transform: translate(508px, 74px); }
+  0.00% { transform: translate(732px, 60px); }
 }
 @keyframes move-seg-5 {
-  0.00% { transform: translate(508px, 74px); }
+  0.00% { transform: translate(732px, 60px); }
 }
 @keyframes move-food {
 }
